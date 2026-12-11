@@ -1,0 +1,11 @@
+[Unit]
+Description=Laptop wall-side kWh meter
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/powercalc
+Restart=always
+Nice=19
+
+[Install]
+WantedBy=multi-user.target

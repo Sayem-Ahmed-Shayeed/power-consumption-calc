@@ -1,0 +1,6 @@
+{
+  "uuid": "powercalc@local",
+  "name": "Power Calc",
+  "description": "Shows this month's laptop electricity use and cost from /run/powercalc.",
+  "shell-version": ["50"]
+}
