@@ -70,7 +70,7 @@ fn main() {
             dt_s: dt,
         };
         m.step(&s, day_key());
-        let rate = fs::read_to_string(RATE).ok().and_then(|s| s.trim().parse().ok()).unwrap_or(8.0);
+        let rate = fs::read_to_string(RATE).ok().and_then(|s| s.trim().parse().ok()).unwrap_or(8.93);
         write_atomic(OUT, &format!(
             "month_kwh={:.3}\ntoday_kwh={:.3}\ncost={:.2}\nwatts={:.1}\ncalibrated={}\nrate={}\n",
             m.month_kwh, m.today_kwh, m.month_kwh * rate, m.est_w, m.calibrated() as u8, rate

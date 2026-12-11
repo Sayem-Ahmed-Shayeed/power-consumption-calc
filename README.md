@@ -15,7 +15,19 @@ sudo ./install.sh
 # log out and back in, then:
 gnome-extensions enable powercalc@local
 ```
-Set your electricity rate (currency per kWh) in `/etc/powercalc.conf`. The default is 8.
+Set your electricity rate (Tk per kWh, VAT included) in `/etc/powercalc.conf`. The default is 8.93: Bangladesh's 76–200 unit residential slab (Tk 8.50) plus 5% VAT. Use the slab your whole household's monthly units fall into (check your bill), because the laptop's usage is billed at that top rate.
+
+| Household units/month | Tk/kWh | With 5% VAT |
+|---|---|---|
+| 0–50 (lifeline) | 4.63 | 4.86 |
+| 0–75 | 5.26 | 5.52 |
+| 76–200 | 8.50 | 8.93 |
+| 201–300 | 9.10 | 9.56 |
+| 301–400 | 9.62 | 10.10 |
+| 401–600 | 15.01 | 15.76 |
+| 600+ | 17.35 | 18.22 |
+
+Rates are from news reports after BERC's June 2026 revision (the 76+ slabs only from bill-calculator sites). Check berc.org.bd or your distributor's notice for the official schedule.
 
 Live numbers: `cat /run/powercalc`. Saved state: `/var/lib/powercalc/state`.
 

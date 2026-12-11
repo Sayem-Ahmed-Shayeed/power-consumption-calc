@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 sudo -u "$SUDO_USER" sh -lc 'PATH="$HOME/.cargo/bin:$PATH" cargo build --release'
 install -m 755 target/release/powercalc /usr/local/bin/powercalc
 install -m 644 powercalc.service /etc/systemd/system/powercalc.service
-[ -f /etc/powercalc.conf ] || echo 8 > /etc/powercalc.conf
+[ -f /etc/powercalc.conf ] || echo 8.93 > /etc/powercalc.conf
 systemctl daemon-reload
 systemctl enable powercalc
 systemctl restart powercalc
